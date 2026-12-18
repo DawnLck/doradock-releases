@@ -14,7 +14,9 @@
 
 ## 让 AI 帮你找素材
 
-在侧栏底部点「AI 接入」，复制接入指令，粘贴给支持 MCP 的助手，例如 Codex、Claude Code 或 Cursor。请只接入你信任的助手。
+在 DoraDock 侧栏底部点「AI 接入」。打开[官网连接指南](https://doradock.vercel.app/#outro-title)，点你在 Mac 上使用的助手，按提示设置。
+
+指南涵盖 Codex、Claude Code、Cursor、Gemini CLI、WorkBuddy、豆包工作、千问办公、MiniMax Code 和 ZCode。其他支持本地 MCP（stdio）的助手也可尝试。只接受网址的版本无法直连。请只接入你信任的助手。
 
 连接后，试着用自己的项目名提问。
 
